@@ -1,0 +1,156 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=1.4cm]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{array}
+\usepackage{multicol}
+\usepackage[spanish, bidi=basic, provide=*]{babel}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+
+
+%\usepackage{fontspec}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+
+\setlist[itemize]{label=-, leftmargin=*, itemsep=2pt, topsep=3pt}
+
+\definecolor{primary}{HTML}{1E3A8A}
+\definecolor{secondary}{HTML}{0F766E}
+\definecolor{alert}{HTML}{B91C1C}
+\definecolor{lightbg}{HTML}{F1F5F9}
+\definecolor{alertbg}{HTML}{FEF2F2}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{\textcolor{primary}{FORMULARIO DE ÁLGEBRA — 3.º ESO}}} \\[4pt]
+    {\small \textit{Guía esencial, estrategias de resolución y errores frecuentes para la ficha de ejercicios}}
+\end{center}
+
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\section*{\textcolor{primary}{1. Traducción al Lenguaje Algebraico}}
+
+Si llamamos $x$ a un número cualquiera (o edad, precio, longitud), las expresiones más habituales son:
+
+\begin{tabularx}{\textwidth}{>{\bfseries}l X | >{\bfseries}l X}
+\toprule
+Enunciado & Expresión & Enunciado & Expresión \\
+\midrule
+Doble / Triple de un número & $2x$ \quad / \quad $3x$ & Número par / Número impar & $2x$ \quad / \quad $2x+1$ (o $2x-1$) \\
+Mitad / Tercera parte & $\dfrac{x}{2}$ \quad / \quad $\dfrac{x}{3}$ & Dos números consecutivos & $x$ \quad y \quad $x+1$ \\
+Un número aumentado en $a$ & $x + a$ & Múltiplo de 5 & $5x$ \\
+Un número disminuido en $a$ & $x - a$ & Descuento del $20\%$ & $x - 0{,}20x = 0{,}80x$ \\
+Cuadrado de la diferencia & $(x - y)^2$ & Diferencia de cuadrados & $x^2 - y^2$ \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\textbf{\textcolor{secondary}{Consejo para problemas de edades y dinero:}} Organiza los datos en una tabla antes de operar. Si te piden la suma de edades \textit{dentro de 5 años}, recuerda sumar $5$ a \textbf{todas} las personas implicadas.
+
+\section*{\textcolor{primary}{2. Monomios y Polinomios}}
+
+\begin{itemize}
+    \item \textbf{Monomio ($a \cdot x^n y^m$):} Consta de \textbf{coeficiente} ($a$, con su signo) y \textbf{parte literal} ($x^n y^m$).
+    \begin{itemize}
+        \item \textbf{Grado del monomio:} Suma de los exponentes de todas sus letras ($n + m$). Un número solo (ej. $-7$) es un monomio de grado $0$. Si una letra no lleva exponente (ej. $y$), su exponente es $1$.
+        \item \textbf{Monomios semejantes:} Tienen exactamente la \textbf{misma parte literal} (mismas letras y mismos exponentes). Solo se pueden sumar o restar monomios semejantes.
+    \end{itemize}
+    \item \textbf{Polinomio $P(x)$:} Suma o resta de varios monomios no semejantes (términos).
+    \begin{itemize}
+        \item \textbf{Grado del polinomio:} El mayor de los grados de sus términos (tras reducir términos semejantes).
+        \item \textbf{Término independiente:} El término que no lleva variable ($x^0$). Coincide siempre con $P(0)$.
+        \item \textbf{Polinomio completo:} Tiene todos los términos desde el grado mayor hasta el término independiente.
+        \item \textbf{Valor numérico $P(a)$:} Se obtiene sustituyendo la $x$ por el número $a$ (siempre entre paréntesis si es negativo).
+    \end{itemize}
+\end{itemize}
+
+\section*{\textcolor{primary}{3. Operaciones con Polinomios}}
+
+\begin{itemize}
+    \item \textbf{Suma y resta:} Se agrupan términos semejantes. Un signo menos delante de un paréntesis cambia el signo de \textbf{todos} los términos de su interior.
+    \item \textbf{Multiplicación:} Se multiplica cada término del primer polinomio por cada término del segundo (propiedad distributiva), multiplicando coeficientes y sumando exponentes de la misma base ($x^a \cdot x^b = x^{a+b}$).
+    \item \textbf{División entera $P(x) : R(x)$:} Se cumple siempre la prueba de la división:
+    \[
+        P(x) = R(x) \cdot C(x) + \text{Resto}(x) \quad \text{con } \text{grado}(\text{Resto}) < \text{grado}(R)
+    \]
+    \textit{Importante:} Ordena ambos polinomios de mayor a menor grado y deja huecos (o pon $0x^n$) en el dividendo si faltan grados intermedios.
+\end{itemize}
+
+\section*{\textcolor{primary}{4. Identidades Notables (Productos Notables)}}
+
+Son indispensables tanto para desarrollar paréntesis rápidamente como para factorizar (en sentido inverso):
+
+\begin{center}
+\begin{tabularx}{0.92\textwidth}{>{\bfseries}l X}
+\toprule
+Nombre & Fórmula \\
+\midrule
+Cuadrado de una suma & $(a + b)^2 = a^2 + 2ab + b^2$ \\
+Cuadrado de una diferencia & $(a - b)^2 = a^2 - 2ab + b^2$ \\
+Suma por diferencia & $(a + b)(a - b) = a^2 - b^2$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section*{\textcolor{primary}{5. Regla de Ruffini, Teorema del Resto y Factorización}}
+
+\begin{itemize}
+    \item \textbf{Regla de Ruffini:} Sirve para dividir un polinomio $P(x)$ entre un binomio de la forma $(x - a)$.
+    \begin{itemize}
+        \item Si divides entre $(x - 3)$, en la caja de Ruffini se pone $a = +3$.
+        \item Si divides entre $(x + 1)$, en la caja se pone $a = -1$ (porque $x + 1 = x - (-1)$).
+        \item El último número obtenido es el \textbf{resto}, y los anteriores son los coeficientes del \textbf{cociente}, que tiene un grado menos que $P(x)$.
+    \end{itemize}
+    \item \textbf{Teorema del Resto:} El resto de dividir $P(x)$ entre $(x - a)$ es igual al valor numérico $P(a)$.
+    \begin{itemize}
+        \item \textit{Aplicación clave:} Si un ejercicio dice que $P(x)$ es \textbf{divisible} por $(x - a)$, entonces $P(a) = 0$. Si dice que da resto $R$, planteas la ecuación $P(a) = R$ para hallar el parámetro ($m$ o $k$).
+    \end{itemize}
+    \item \textbf{Protocolo para factorizar un polinomio:}
+    \begin{enumerate}
+        \item \textbf{Sacar factor común} siempre que todos los términos tengan una letra o un divisor numérico en común.
+        \item Buscar \textbf{identidades notables} (si tiene 2 términos restando, prueba $a^2 - b^2$; si tiene 3, prueba $(a \pm b)^2$).
+        \item Aplicar \textbf{Ruffini} probando con los divisores positivos y negativos del término independiente hasta llegar a grado 2 (donde puedes usar la fórmula de la ecuación de 2.º grado $ax^2+bx+c=0 \Rightarrow a(x-x_1)(x-x_2)$).
+    \end{enumerate}
+\end{itemize}
+
+\section*{\textcolor{primary}{6. Fracciones Algebraicas y Geometría}}
+
+\begin{itemize}
+    \item \textbf{Simplificación de fracciones algebraicas:} Factoriza completamente el numerador y el denominador por separado, y tacha únicamente los \textbf{factores idénticos que estén multiplicando} arriba y abajo.
+    \item \textbf{Geometría con polinomios:}
+    \begin{itemize}
+        \item \textbf{Perímetro:} Suma de todos los lados exteriores de la figura (cuidado en figuras compuestas de no sumar lados interiores).
+        \item \textbf{Área de regiones sombreadas (con hueco):} $\text{Área sombreada} = \text{Área exterior} - \text{Área interior}$. Si un marco mide $x$ por cada lado dentro de un cuadrado de lado $y$, el lado interior mide $y - 2x$.
+        \item \textbf{Área total de un ortoedro} de aristas $a, b, c$: $A_{\text{total}} = 2(ab + ac + bc)$.
+    \end{itemize}
+\end{itemize}
+
+\section*{\textcolor{alert}{7. Errores Comunes que Debes Evitar}}
+
+\begin{tabularx}{\textwidth}{>{\columncolor{alertbg}}X >{\columncolor{lightbg}}X}
+\toprule
+\textbf{\textcolor{alert}{Error Frecuente (¡NO HACER!)}} & \textbf{\textcolor{secondary}{Forma Correcta}} \\
+\midrule
+Olvidar el doble producto en identidades notables: \newline $(2x - 3)^2 = 4x^2 + 9$ \quad o \quad $(x + 4)^2 = x^2 + 16$ & Aplicar siempre el término $2ab$: \newline $(2x - 3)^2 = 4x^2 - 12x + 9$ \\
+\midrule
+Tachar sumandos en fracciones algebraicas: \newline $\dfrac{x^2 - 1}{x^2 + 2x} \neq \dfrac{-1}{2x}$ & Solo se simplifican factores tras factorizar: \newline $\dfrac{(x+1)(x-1)}{x(x+2)}$ (no se puede simplificar más) \\
+\midrule
+No usar paréntesis al calcular valores negativos: \newline Para $x = -3$, poner $-3^2 = -9$ & Encerrar el número negativo entre paréntesis: \newline $(-3)^2 = +9$ \\
+\midrule
+No cambiar todos los signos tras un menos: \newline $2p(x) - (5x^3 - 2x^2 + 3x) = 2p(x) - 5x^3 - 2x^2 + 3x$ & Cambiar el signo a cada término del paréntesis: \newline $2p(x) - 5x^3 + 2x^2 - 3x$ \\
+\midrule
+Olvidar los ceros en Ruffini cuando falta un grado: \newline En $x^3 - 1$, poner solo coeficientes $1 \quad -1$ & Rellenar con $0$ los grados ausentes ($x^2$ y $x$): \newline $1 \quad 0 \quad 0 \quad -1$ \\
+\bottomrule
+\end{tabularx}
+
+\end{document}
