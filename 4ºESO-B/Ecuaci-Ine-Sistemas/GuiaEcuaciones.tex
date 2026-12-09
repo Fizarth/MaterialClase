@@ -1,0 +1,134 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquot]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{tikz}
+\usetikzlibrary{patterns,arrows.meta}
+
+% Desactivar atajos conflictivos de babel en el preámbulo
+\spanishdeactivate{<>}
+
+% Configuración de márgenes aprovechados
+\geometry{top=1.3cm, bottom=1.3cm, left=1.5cm, right=1.5cm}
+
+% Ajuste global de listas
+\setlist[enumerate,1]{itemsep=5pt, topsep=3pt}
+\setlist[itemize]{itemsep=2pt, topsep=2pt, leftmargin=1.2em}
+
+% Reducir espacio en multicols
+\setlength{\multicolsep}{4pt}
+
+\definecolor{numcolor}{rgb}{0.1, 0.4, 0.7}
+\newcommand{\seccion}[1]{\vspace{0.25cm}\noindent{\large\textbf{\textcolor{numcolor}{#1}}}\par\vspace{0.1cm}}
+
+\begin{document}
+
+\shorthandoff{<>}
+
+\begin{center}
+    {\LARGE \textbf{Formulario y Tips: Resolución de Ecuaciones}}\\[0.1cm]
+\end{center}
+
+\begin{multicols}{2}
+
+\seccion{1. Ecuaciones de 2.º Grado ($ax^2+bx+c=0$)}
+\begin{itemize}
+    \item \textbf{Limpieza previa:} Quita denominadores multiplicando todo por el $\text{m.c.m.}$ y desarrolla identidades notables:
+    \begin{align*}
+        (a \pm b)^2 &= a^2 \pm 2ab + b^2 \\
+        (a+b)(a-b) &= a^2 - b^2
+    \end{align*}
+    \item \textbf{Incompleta ($b=0$):} $ax^2+c=0 \Rightarrow x = \pm\sqrt{-\frac{c}{a}}$
+    \item \textbf{Incompleta ($c=0$):} $ax^2+bx=0 \Rightarrow x(ax+b)=0 \Rightarrow \begin{cases} x_1 = 0 \\ x_2 = -\frac{b}{a} \end{cases}$
+    \item \textbf{Completa:} $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$
+\end{itemize}
+
+\seccion{2. Ecuaciones Bicuadradas ($ax^4+bx^2+c=0$)}
+\begin{itemize}
+    \item \textbf{Cambio de variable:} Haz $t = x^2$ (con $t \ge 0$) para obtener $at^2 + bt + c = 0$.
+    \item \textbf{Deshacer el cambio:} Por cada solución positiva $t_i$, obtienes dos soluciones: $x = \pm\sqrt{t_i}$. Si $t_i < 0$, no aporta soluciones reales.
+    \item \textbf{Atajo sin $t$:} Si falta término independiente ($x^4 - 9x^2 = 0$), saca factor común $x^2(x^2-9)=0$. Si falta $x^2$ ($x^4 - 81 = 0$), despeja $x = \pm\sqrt[4]{81} = \pm 3$.
+\end{itemize}
+
+\seccion{3. Grado mayor que 2 ($P(x) = 0$)}
+\begin{itemize}
+    \item Ordena e iguala a $0$. Si no hay término independiente, saca factor común $x$.
+    \item \textbf{Regla de Ruffini:} Busca raíces enteras entre los divisores del término independiente. Si el coeficiente principal $a_n \neq 1$, prueba también fracciones $\pm\frac{\text{div. término indep.}}{\text{div. coef. principal}}$.
+    \item Para al llegar a grado 2 y usa la fórmula cuadrática.
+\end{itemize}
+
+\seccion{4. Ecuaciones con Radicales ($\sqrt{\phantom{x}}$)}
+\begin{itemize}
+    \item \textbf{Una raíz:} Aíslala en un miembro y eleva ambos lados al cuadrado.
+    \item \textbf{Dos raíces:} Aísla una raíz en cada lado (o deja una sola aislada), eleva al cuadrado, simplifica y vuelve a aislar la raíz restante para elevar al cuadrado una segunda vez.
+    \item \textbf{Tip Ej. 4d ($x - \sqrt{x} = 2$):} Puedes hacer el cambio $t = \sqrt{x} \Rightarrow t^2 - t - 2 = 0$.
+    \item \textbf{\textcolor{red}{¡OBLIGATORIO!}} Comprueba siempre las soluciones en la ecuación original (al elevar al cuadrado aparecen soluciones falsas).
+\end{itemize}
+
+\seccion{5. Ecuaciones Racionales ($x$ en el denominador)}
+\begin{itemize}
+    \item \textbf{Factoriza denominadores} antes de calcular el $\text{m.c.m.}$ (ej. $x^2-3x+2 = (x-1)(x-2)$).
+    \item Multiplica toda la ecuación por el $\text{m.c.m.}$ para eliminar denominadores.
+    \item \textbf{\textcolor{red}{¡OBLIGATORIO!}} Descarta cualquier solución que anule algún denominador original.
+\end{itemize}
+
+\seccion{6. Ecuaciones Exponenciales}
+\begin{itemize}
+    \item \textbf{Propiedades clave:}
+    \[
+        a^{x+n} = a^x \cdot a^n \qquad a^{x-n} = \frac{a^x}{a^n} \qquad a^{nx} = (a^x)^n
+    \]
+    \item \textbf{Caso 1 (Igualación de bases):} Expresa ambos lados como potencia de la misma base e iguala exponentes: $a^{f(x)} = a^{g(x)} \Rightarrow f(x) = g(x)$. (Recuerda: $1 = a^0$ y $\frac{1}{\sqrt{8}} = 2^{-3/2}$).
+    \item \textbf{Caso 2 (Sumas/restas con misma base):} Descompón las potencias y saca factor común $a^x$ (ej. $3^x - 3^{x-1} = 3^x(1 - \frac{1}{3})$).
+    \item \textbf{Caso 3 (Ecuación de 2.º grado oculta):} Si aparecen $a^{2x}$ y $a^x$ (o $9^x$ y $3^x$), haz el cambio $t = a^x$.
+    \item \textbf{Caso 4 (Bases distintas sin relación, ej. $5^{2x-1}=7$):} Aplica logaritmos a ambos lados: $(2x-1)\log 5 = \log 7$.
+\end{itemize}
+
+\seccion{7. Ecuaciones Logarítmicas}
+\begin{itemize}
+    \item \textbf{Definición:} $\log_b A = C \iff b^C = A$
+    \item \textbf{Propiedades:}
+    \begin{align*}
+        \log_b(A \cdot B) &= \log_b A + \log_b B \\
+        \log_b\left(\frac{A}{B}\right) &= \log_b A - \log_b B \\
+        \log_b(A^n) &= n \cdot \log_b A
+    \end{align*}
+    \item \textbf{Cambio de base (para bases distintas):}
+    \[
+        \log_b A = \frac{\log_c A}{\log_c b} \qquad \text{En particular: } \log_x b = \frac{1}{\log_b x}
+    \]
+    \textit{Tip:} $\log_9 A = \frac{1}{2}\log_3 A$ y $\log_{25} 16 = \log_{5^2}(4^2) = \log_5 4$.
+    \item \textbf{Estrategia:} Agrupa cada miembro en un solo logaritmo y tacha los logaritmos ($\log_b A = \log_b B \Rightarrow A = B$), o aplica la definición si un lado es un número. Si hay $(\log x)^2$, haz $t = \log x$.
+    \item \textbf{\textcolor{red}{¡OBLIGATORIO!}} Comprueba que los argumentos de todos los logaritmos iniciales sean estrictamente positivos ($> 0$).
+\end{itemize}
+
+\seccion{8. Factorizadas: $(A)\cdot(B)\cdot(C) = 0$}
+\begin{itemize}
+    \item Un producto es cero si y solo si alguno de sus factores es cero: iguala cada paréntesis a $0$ por separado.
+    \item Si te dan el polinomio desarrollado, saca factor común y aplica Ruffini para dejarlo factorizado.
+\end{itemize}
+
+\end{multicols}
+
+\vspace{0.1cm}
+\hrule
+\seccion{9. Guía rápida para plantear los Problemas (Ejercicios 9 al 19)}
+\begin{multicols}{2}
+\begin{itemize}
+    \item \textbf{Fracciones sucesivas (Ej. 9):} Si gastas $\frac{2}{5}x + 500$, te queda $\frac{3}{5}x - 500$. Calcula la segunda etapa sobre \emph{lo que queda}.
+    \item \textbf{Mezclas (Ej. 10):} $\text{Litros}_1 \cdot P_1 + \text{Litros}_2 \cdot P_2 = \text{Litros}_{\text{total}} \cdot P_{\text{mezcla}}$ (con $L_2 = 2000 - L_1$).
+    \item \textbf{Grifos / Bombas (Ej. 11):} Suma velocidades de trabajo: $\frac{1}{t_1} + \frac{1}{t_2} = \frac{1}{t_{\text{juntos}}}$.
+    \item \textbf{Edades (Ej. 12 y 16):} Haz una tabla \emph{Hoy / Dentro de $n$ años}. Si hoy es $x$, dentro de $n$ años será $x+n$ para ambos. *(Nota: en el 16 sale $x$ negativo, ¡piensa dónde está el padre!)*.
+    \item \textbf{Sistemas de conteo (Ej. 13):} Coches ($4$ ruedas) y motos ($2$ ruedas): $x+y=110$ y $4x+2y=360$.
+    \item \textbf{Porcentajes encadenados (Ej. 14):} Subir un $12\%$ es multiplicar por $1{,}12$; bajar un $12\%$ es multiplicar por $0{,}88$.
+    \item \textbf{Geometría (Ej. 15):} Área rectángulo $(x+2)(x+7) = 2x^2 + 22$.
+    \item \textbf{Números y Enjambre (Ej. 17 y 18):} Inverso de $x$ es $\frac{1}{x}$. En el 18, la suma de todas las abejas (posadas + atrás + 2 junto al loto) es $x$; haz $t = \sqrt{x/2}$ para evitar raíces.
+    \item \textbf{Crecimiento exponencial (Ej. 19):} $\text{Población}(t) = P_0 \cdot r^t \Rightarrow 2 \cdot 5^t = 19.531.250$.
+\end{itemize}
+\end{multicols}
+
+\end{document}

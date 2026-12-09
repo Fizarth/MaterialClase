@@ -1,0 +1,154 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquot]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{tikz}
+\usetikzlibrary{patterns,arrows.meta}
+
+% Desactivar atajos conflictivos de babel en el preámbulo
+\spanishdeactivate{<>}
+
+% Configuración de márgenes
+\geometry{top=1.5cm, bottom=1.5cm, left=1.5cm, right=1.5cm}
+
+% Definición de colores
+\definecolor{numcolor}{rgb}{0.1, 0.4, 0.7}
+\definecolor{mainblue}{rgb}{0.1, 0.4, 0.7}
+\definecolor{boxbg}{rgb}{0.93, 0.95, 0.98}
+
+% Estilo de cajas de sección
+\newcommand{\sectionbox}[1]{%
+  \vspace{0.15cm}\noindent
+  \fcolorbox{mainblue}{boxbg}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\textbf{\color{mainblue}\small #1}}}%
+  \vspace{0.2cm}%
+}
+
+% Ajustes de separación entre columnas y listas
+\setlength{\columnsep}{1cm}
+\setlist[enumerate]{itemsep=4pt, topsep=2pt, leftmargin=*}
+
+\begin{document}
+
+\shorthandoff{<>}
+
+\begin{center}
+    {\LARGE \textbf{Solucionario — Identidades notables con raíces}}\\[0.2cm]
+\end{center}
+
+\sectionbox{
+    $(A + B)^2 = A^2 + 2AB + B^2$ \hfill
+    $(A - B)^2 = A^2 - 2AB + B^2$ \hfill
+    $(A + B)(A - B) = A^2 - B^2$ 
+}
+
+\textbf{1. Desarrolla y simplifica las siguientes operaciones con radicales:}
+
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item $4 \cdot 2 = \mathbf{8}$
+    \item $9 \cdot 5 = \mathbf{45}$
+    \item $1 + 2\sqrt{2} + 2 = \mathbf{3 + 2\sqrt{2}}$
+    \item $2 + 2\sqrt{6} + 3 = \mathbf{5 + 2\sqrt{6}}$
+    \item $3 - 2\sqrt{6} + 2 = \mathbf{5 - 2\sqrt{6}}$
+    \item $2 - 1 = \mathbf{1}$
+    \item $3 - 2 = \mathbf{1}$
+    \item $(1+\sqrt{2})(1-2\sqrt{2}) = \mathbf{-3 - \sqrt{2}}$
+    \item $(2-\sqrt{3})(1+2\sqrt{3}) = \mathbf{-4 + 3\sqrt{3}}$
+    \item $\mathbf{6\sqrt{6}}$
+    \item $16\sqrt{16} = \mathbf{64}$
+    \item $6\sqrt{18} = \mathbf{18\sqrt{2}}$
+    \item $6 \cdot 15 = \mathbf{90}$
+    \item $25 \cdot 3 = \mathbf{75}$
+    \item $25 + 10\sqrt{3} + 3 = \mathbf{28 + 10\sqrt{3}}$
+    \item $25 - 10\sqrt{3} + 3 = \mathbf{28 - 10\sqrt{3}}$
+    \item $25 - 3 = \mathbf{22}$
+    \item $5 + 2\sqrt{15} + 3 = \mathbf{8 + 2\sqrt{15}}$
+    \item $5 - 2\sqrt{15} + 3 = \mathbf{8 - 2\sqrt{15}}$
+    \item $18 + 12\sqrt{6} + 12 = \mathbf{30 + 12\sqrt{6}}$
+    \item $12 - 18 = \mathbf{-6}$
+    \item $\mathbf{2 - 4\sqrt{2}}$
+    \item $\mathbf{2\sqrt{3} - 3}$
+    \item $6\sqrt{6} - 6\sqrt{3} + 4\sqrt{3} - 2\sqrt{6} = \mathbf{4\sqrt{6} - 2\sqrt{3}}$
+    \item $\mathbf{10 - 5\sqrt{5}}$
+    \item $2 + 2\sqrt{6} - 45 = \mathbf{-43 + 2\sqrt{6}}$
+    \item $7\sqrt{2} \cdot 4\sqrt{2} = \mathbf{56}$
+    \item $20 - 50 = \mathbf{-30}$
+    \item $6\sqrt{10} + 4\sqrt{5} - 30 - 10\sqrt{2}$
+    \item $(6\sqrt{3}-3)(1+\sqrt{3}) = \mathbf{15 + 3\sqrt{3}}$
+    \item $2\sqrt{2} \cdot (-8\sqrt{2}) = \mathbf{-32}$
+    \item $(11 + 2\sqrt{30}) + (11 - 2\sqrt{30}) = \mathbf{22}$
+    \item $(10 + 2\sqrt{21})(5 - \sqrt{21}) = 2(25 - 21) = \mathbf{8}$
+    \item $8\sqrt{2} \cdot \sqrt{2} = \mathbf{16}$
+    \item $12 - 12\sqrt{6} + 18 = \mathbf{30 - 12\sqrt{6}}$
+    \item $(3 - 2) - \sqrt{15} + \sqrt{10} = \mathbf{1 - \sqrt{15} + \sqrt{10}}$
+\end{enumerate}
+\end{multicols}
+
+
+\textbf{2. Desarrolla y simplifica las siguientes expresiones aplicando las identidades notables:}
+
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+    % Nivel básico
+    \item $\mathbf{x^2 + 6x + 9}$
+    \item $\mathbf{4x^2 - 20x + 25}$
+    \item $\mathbf{9x^2 - 16}$
+    \item $\mathbf{x^4 + 4x^2 + 4}$
+    \item $\mathbf{16x^4 - 24x^3 + 9x^2}$
+    \item $\mathbf{25x^6 - 4x^2}$
+    
+    % Nivel intermedio: coeficientes fraccionarios
+    \item $\mathbf{\dfrac{x^2}{4} + 3x + 9}$
+    \item $\mathbf{4x^2 - \dfrac{4}{3}x + \dfrac{1}{9}}$
+    \item $\mathbf{\dfrac{9x^2}{16} - \dfrac{4}{25}}$
+    
+    % Nivel intermedio-alto: identidades notables combinando x y radicales
+    \item $\mathbf{x^2 + 2\sqrt{2}x + 2}$
+    \item $\mathbf{4x^2 - 4\sqrt{3}x + 3}$
+    \item $\mathbf{x^2 - 5}$
+    \item $\mathbf{9x^2 - 8}$
+    \item $\mathbf{2x^2 + 2\sqrt{6}x + 3}$
+    \item $\mathbf{12x^2 - 4\sqrt{15}x + 5}$
+    \item $\mathbf{x + 8\sqrt{x} + 16}$
+    \item $\mathbf{2x - 3}$
+    
+    % Nivel avanzado: operaciones combinadas
+    \item $(x^2+2\sqrt{3}x+3)-(x^2-2\sqrt{3}x+3) = \mathbf{4\sqrt{3}x}$
+    \item $(4x^2-5)+(x^2-2\sqrt{5}x+5) = \mathbf{5x^2 - 2\sqrt{5}x}$
+    \item $(2x^2+2\sqrt{2}x+1)-(2x^2-9) = \mathbf{2\sqrt{2}x + 10}$
+\end{enumerate}
+\end{multicols}
+
+\vspace{0.2cm}
+\textbf{3. Desarrolla y simplifica las siguientes expresiones con radicales algebraicos (considerando radicandos $\ge 0$):}
+
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+    % Nivel 1: Radicandos simples con x
+    \item $\mathbf{x + 6\sqrt{x} + 9}$
+    \item $\mathbf{3x - 4\sqrt{3x} + 4}$
+    \item $\mathbf{4x - 25}$
+    \item $\mathbf{5x + 2\sqrt{10x} + 2}$
+    \item $\mathbf{18x - 6\sqrt{6x} + 3}$
+
+    % Nivel 2: x dentro de ambos términos
+    \item $x + 2x\sqrt{2} + 2x = \mathbf{(3 + 2\sqrt{2})x}$
+    \item $3x - 2x\sqrt{3} + x = \mathbf{(4 - 2\sqrt{3})x}$
+    \item $5x - 3x = \mathbf{2x}$
+    \item $\mathbf{x^2 + 2x\sqrt{x} + x}$
+    \item $\mathbf{x^2 - 2x}$
+
+    % Nivel 3: Radicandos compuestos (binomios dentro de la raíz)
+    \item $x + 1 + 4\sqrt{x + 1} + 4 = \mathbf{x + 5 + 4\sqrt{x + 1}}$
+    \item $2x - 3 - 2\sqrt{2x - 3} + 1 = \mathbf{2x - 2 - 2\sqrt{2x - 3}}$
+    \item $(x + 4) - x = \mathbf{4}$
+    \item $(x + 1) + 2\sqrt{x^2 - 1} + (x - 1) = \mathbf{2x + 2\sqrt{x^2 - 1}}$
+    \item $(2x + 1) - 2\sqrt{4x^2 - 1} + (2x - 1) = \mathbf{4x - 2\sqrt{4x^2 - 1}}$
+\end{enumerate}
+\end{multicols}
+
+\end{document}
