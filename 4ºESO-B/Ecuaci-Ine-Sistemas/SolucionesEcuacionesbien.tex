@@ -1,0 +1,449 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquot]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+
+\spanishdeactivate{<>}
+
+\geometry{top=1.5cm, bottom=1.5cm, left=1.6cm, right=1.6cm}
+
+\setlist[enumerate,1]{itemsep=6pt, topsep=4pt}
+\setlist[enumerate,2]{itemsep=3pt, topsep=2pt, leftmargin=1.5em}
+\setlength{\multicolsep}{4pt}
+
+\definecolor{numcolor}{rgb}{0.1, 0.4, 0.7}
+
+\begin{document}
+
+\shorthandoff{<>}
+
+\begin{center}
+    {\LARGE \textbf{Solucionario — Ficha de Repaso Tema 3}}\\[0.1cm]
+    {\large \color{numcolor} \textbf{Ecuaciones, inecuaciones y sistemas (4.º ESO B)}}
+\end{center}
+
+\begin{enumerate}
+    \item Resuelve las siguientes ecuaciones de segundo grado (si son incompletas intenta resolverlas sin aplicar la fórmula general):
+        \begin{multicols}{2}
+        \begin{enumerate}
+            \item $\dfrac{x+7}{12}-\dfrac{x^2+1}{4}=1-\dfrac{x^2+2}{3}$
+            
+            \textcolor{blue}{m.c.m. $= 12 \Rightarrow (x+7) - 3(x^2+1) = 12 - 4(x^2+2)$ \\
+            $x + 7 - 3x^2 - 3 = 12 - 4x^2 - 8 \Rightarrow x^2 + x = 0 \Rightarrow x(x+1) = 0$ \\
+            \textbf{Sol:} $x_1 = 0, \quad x_2 = -1$}
+
+            \item $(3x-1)(3x+1)+\dfrac{1}{2}(x-2)^2=1-2x$
+            
+            \textcolor{blue}{$9x^2 - 1 + \dfrac{1}{2}(x^2 - 4x + 4) = 1 - 2x$ \\
+            $18x^2 - 2 + x^2 - 4x + 4 = 2 - 4x \Rightarrow 19x^2 = 0$ \\
+            \textbf{Sol:} $x = 0$ (doble)}
+
+            \item $\dfrac{x^2+2}{3} - \dfrac{x^2+1}{4} = 1 - \dfrac{x+7}{12}$
+            
+            \textcolor{blue}{m.c.m. $= 12 \Rightarrow 4(x^2+2) - 3(x^2+1) = 12 - (x+7)$ \\
+            $4x^2 + 8 - 3x^2 - 3 = 12 - x - 7 \Rightarrow x^2 + x = 0 \Rightarrow x(x+1) = 0$ \\
+            \textbf{Sol:} $x_1 = 0, \quad x_2 = -1$}
+
+            \item $\dfrac{x(x-2)}{4} - \dfrac{x+1}{6} = \dfrac{x-3}{2} - \dfrac{x-4}{3}$
+            
+            \textcolor{blue}{m.c.m. $= 12 \Rightarrow 3(x^2-2x) - 2(x+1) = 6(x-3) - 4(x-4)$ \\
+            $3x^2 - 6x - 2x - 2 = 6x - 18 - 4x + 16 \Rightarrow 3x^2 - 10x = 0 \Rightarrow x(3x-10) = 0$ \\
+            \textbf{Sol:} $x_1 = 0, \quad x_2 = \dfrac{10}{3}$}
+
+            \item $\dfrac{(2x+1)(2x-1)}{3} - \dfrac{(x-2)^2}{4} = \dfrac{3x+4}{6} + \dfrac{x^2}{3}$
+            
+            \textcolor{blue}{m.c.m. $= 12 \Rightarrow 4(4x^2-1) - 3(x^2-4x+4) = 2(3x+4) + 4x^2$ \\
+            $16x^2 - 4 - 3x^2 + 12x - 12 = 6x + 8 + 4x^2 \Rightarrow 9x^2 + 6x - 24 = 0 \Rightarrow 3x^2 + 2x - 8 = 0$ \\
+            \textbf{Sol:} $x_1 = \dfrac{4}{3}, \quad x_2 = -2$}
+
+            \item $\dfrac{(x+1)(x-3)}{2} + x = \dfrac{x}{4}$
+            
+            \textcolor{blue}{m.c.m. $= 4 \Rightarrow 2(x^2-2x-3) + 4x = x \Rightarrow 2x^2 - 4x - 6 + 4x = x$ \\
+            $2x^2 - x - 6 = 0$ \\
+            \textbf{Sol:} $x_1 = 2, \quad x_2 = -\dfrac{3}{2}$}
+
+            \item $x + \dfrac{3x+1}{2} - \dfrac{x-2}{3} = x^2 - 2$
+            
+            \textcolor{blue}{m.c.m. $= 6 \Rightarrow 6x + 3(3x+1) - 2(x-2) = 6x^2 - 12$ \\
+            $6x + 9x + 3 - 2x + 4 = 6x^2 - 12 \Rightarrow 6x^2 - 13x - 19 = 0$ \\
+            \textbf{Sol:} $x_1 = \dfrac{19}{6}, \quad x_2 = -1$}
+
+            \item $x\left(x + \dfrac{1}{2}\right) - \dfrac{x-2}{2} + \dfrac{x^2-1}{3} = 0$
+            
+            \textcolor{blue}{$x^2 + \dfrac{x}{2} - \dfrac{x-2}{2} + \dfrac{x^2-1}{3} = 0 \xrightarrow{\text{m.c.m. } 6} 6x^2 + 3x - 3x + 6 + 2x^2 - 2 = 0$ \\
+            $8x^2 + 4 = 0 \Rightarrow x^2 = -\dfrac{1}{2}$ \\
+            \textbf{Sol:} No tiene solución real.}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones bicuadradas:
+        \begin{multicols}{2}
+        \begin{enumerate}
+            \item $36x^4-13x^2+1=0$
+            
+            \textcolor{blue}{Cambio $t = x^2 \Rightarrow 36t^2 - 13t + 1 = 0 \Rightarrow t_1 = \dfrac{1}{4}, \; t_2 = \dfrac{1}{9}$ \\
+            \textbf{Sol:} $x = \pm \dfrac{1}{2}, \quad x = \pm \dfrac{1}{3}$}
+
+            \item $x^4 - 3x^2 - 4 = 0$
+            
+            \textcolor{blue}{$t^2 - 3t - 4 = 0 \Rightarrow t_1 = 4, \; t_2 = -1 \text{ (no válida)}$ \\
+            \textbf{Sol:} $x = \pm 2$}
+
+            \item $x^4 - 5x^2 - 36 = 0$
+            
+            \textcolor{blue}{$t^2 - 5t - 36 = 0 \Rightarrow t_1 = 9, \; t_2 = -4 \text{ (no válida)}$ \\
+            \textbf{Sol:} $x = \pm 3$}
+
+            \item $25x^4 - 26x^2 + 1 = 0$
+            
+            \textcolor{blue}{$25t^2 - 26t + 1 = 0 \Rightarrow t_1 = 1, \; t_2 = \dfrac{1}{25}$ \\
+            \textbf{Sol:} $x = \pm 1, \quad x = \pm \dfrac{1}{5}$}
+
+            \item $x^4 - 81 = 0$
+            
+            \textcolor{blue}{$x^4 = 81 \Rightarrow x^2 = 9$ (en $\mathbb{R}$) \\
+            \textbf{Sol:} $x = \pm 3$}
+
+            \item $x^4 - 9x^2 = 0$
+            
+            \textcolor{blue}{$x^2(x^2 - 9) = 0 \Rightarrow x^2 = 0 \text{ o } x^2 = 9$ \\
+            \textbf{Sol:} $x = 0 \text{ (doble)}, \quad x = \pm 3$}
+
+            \item $9x^4 - 10x^2 + 1 = 0$
+            
+            \textcolor{blue}{$9t^2 - 10t + 1 = 0 \Rightarrow t_1 = 1, \; t_2 = \dfrac{1}{9}$ \\
+            \textbf{Sol:} $x = \pm 1, \quad x = \pm \dfrac{1}{3}$}
+
+            \item $(2x^2 + 1)^2 - 5 = (x^2 + 2)(x^2 - 2)$
+            
+            \textcolor{blue}{$4x^4 + 4x^2 + 1 - 5 = x^4 - 4 \Rightarrow 3x^4 + 4x^2 = 0 \Rightarrow x^2(3x^2 + 4) = 0$ \\
+            \textbf{Sol:} $x = 0$ (doble)}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones de grado mayor que 2:
+        \begin{multicols}{2}
+        \begin{enumerate}
+            \item $4x^4-x^3-28x^2+31x-6=0$
+            
+            \textcolor{blue}{Factorizando (Ruffini): $(x-1)(x-2)(x+3)(4x-1) = 0$ \\
+            \textbf{Sol:} $x_1 = 1, \; x_2 = 2, \; x_3 = -3, \; x_4 = \dfrac{1}{4}$}
+
+            \item $x^3 -7x^2 -4x+28 =0$
+            
+            \textcolor{blue}{$x^2(x-7) - 4(x-7) = 0 \Rightarrow (x-7)(x^2-4) = 0$ \\
+            \textbf{Sol:} $x_1 = 7, \; x_2 = 2, \; x_3 = -2$}
+
+            \item $x^3 +7x+15 = 7x^2$
+            
+            \textcolor{blue}{$x^3 - 7x^2 + 7x + 15 = 0 \Rightarrow (x+1)(x-3)(x-5) = 0$ \\
+            \textbf{Sol:} $x_1 = -1, \; x_2 = 3, \; x_3 = 5$}
+
+            \item $x^3 - 2x^2 - 5x + 6 = 0$
+            
+            \textcolor{blue}{$(x-1)(x+2)(x-3) = 0$ \\
+            \textbf{Sol:} $x_1 = 1, \; x_2 = -2, \; x_3 = 3$}
+
+            \item $x^3 - 3x^2 - 9x - 5 = 0$
+            
+            \textcolor{blue}{$(x+1)^2(x-5) = 0$ \\
+            \textbf{Sol:} $x_1 = -1 \text{ (doble)}, \; x_2 = 5$}
+
+            \item $x^4 - 2x^3 - 7x^2 + 8x + 12 = 0$
+            
+            \textcolor{blue}{$(x+1)(x-2)(x+2)(x-3) = 0$ \\
+            \textbf{Sol:} $x_1 = -1, \; x_2 = 2, \; x_3 = -2, \; x_4 = 3$}
+
+            \item $2x^4 - 3x^3 - 6x^2 + 5x + 6 = 0$
+            
+            \textcolor{blue}{$(x-1)(x+1)(x-2)(2x-3) = 0$ \\
+            \textbf{Sol:} $x_1 = 1, \; x_2 = -1, \; x_3 = 2, \; x_4 = \dfrac{3}{2}$}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones con radicales (recuerda que hay que comprobar los valores obtenidos para ver cuáles son realmente solución):
+        \begin{multicols}{3}
+        \begin{enumerate}
+            \item $\sqrt{4x+5}-\sqrt{3x+1}=1$
+            
+            \textcolor{blue}{$\sqrt{4x+5} = 1 + \sqrt{3x+1} \Rightarrow x + 3 = 2\sqrt{3x+1}$ \\
+            $x^2 - 6x + 5 = 0 \Rightarrow x_1 = 5, \; x_2 = 1$ \\
+            Comprobación: ambas válidas. \\
+            \textbf{Sol:} $x_1 = 5, \; x_2 = 1$}
+
+            \item $\dfrac{1}{2}\sqrt{1+\sqrt{x+1}}=1$
+            
+            \textcolor{blue}{$\sqrt{1+\sqrt{x+1}} = 2 \Rightarrow 1 + \sqrt{x+1} = 4 \Rightarrow \sqrt{x+1} = 3$ \\
+            $x + 1 = 9 \Rightarrow x = 8$ (válida). \\
+            \textbf{Sol:} $x = 8$}
+
+            \item $\sqrt{3x + 4} = 4 - 2x$
+            
+            \textcolor{blue}{$3x + 4 = 16 - 16x + 4x^2 \Rightarrow 4x^2 - 19x + 12 = 0$ \\
+            $x_1 = 4 \text{ (no válida)}, \; x_2 = \dfrac{3}{4} \text{ (válida)}$ \\
+            \textbf{Sol:} $x = \dfrac{3}{4}$}
+
+            \item $x - \sqrt{x} = 2$
+            
+            \textcolor{blue}{$x - 2 = \sqrt{x} \Rightarrow x^2 - 5x + 4 = 0$ \\
+            $x_1 = 4 \text{ (válida)}, \; x_2 = 1 \text{ (no válida)}$ \\
+            \textbf{Sol:} $x = 4$}
+
+            \item $x - \sqrt{169 - x^2} = 17$
+            
+            \textcolor{blue}{$x - 17 = \sqrt{169 - x^2} \Rightarrow 2x^2 - 34x + 120 = 0$ \\
+            $x_1 = 12 \text{ (no válida)}, \; x_2 = 5 \text{ (no válida)}$ \\
+            \textbf{Sol:} No tiene solución.}
+
+            \item $x + \sqrt{5x + 10} = 8$
+            
+            \textcolor{blue}{$\sqrt{5x + 10} = 8 - x \Rightarrow x^2 - 21x + 54 = 0$ \\
+            $x_1 = 18 \text{ (no válida)}, \; x_2 = 3 \text{ (válida)}$ \\
+            \textbf{Sol:} $x = 3$}
+
+            \item $x + 1 - \sqrt{5x + 1} = 0$
+            
+            \textcolor{blue}{$x + 1 = \sqrt{5x + 1} \Rightarrow x^2 - 3x = 0$ \\
+            $x_1 = 0 \text{ (válida)}, \; x_2 = 3 \text{ (válida)}$ \\
+            \textbf{Sol:} $x_1 = 0, \; x_2 = 3$}
+
+            \item $\sqrt{x^2 + 3} - \sqrt{3 - x} = 0$
+            
+            \textcolor{blue}{$x^2 + 3 = 3 - x \Rightarrow x^2 + x = 0$ \\
+            $x_1 = 0 \text{ (válida)}, \; x_2 = -1 \text{ (válida)}$ \\
+            \textbf{Sol:} $x_1 = 0, \; x_2 = -1$}
+
+            \item $\sqrt{x + 4} - \sqrt{6 - x} = -2$
+            
+            \textcolor{blue}{$\sqrt{x+4} = \sqrt{6-x} - 2 \Rightarrow 2x - 6 = -4\sqrt{6-x}$ \\
+            $x^2 + 10x - 39 = 0 \Rightarrow x_1 = 3 \text{ (no válida)}, \; x_2 = -13 \notin \text{Dom}$ \\
+            \textbf{Sol:} No tiene solución.}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones con la $x$ en el denominador:
+        \begin{multicols}{2}
+        \begin{enumerate}
+            \item $\dfrac{1}{x^2-3x+2}+\dfrac{1}{x-1}=\dfrac{1}{x-2}$
+            
+            \textcolor{blue}{m.c.m. $= (x-1)(x-2) \Rightarrow 1 + (x-2) = x - 1 \Rightarrow x - 1 = x - 1$ \\
+            Identidad válida para todo $x \neq 1, 2$. \\
+            \textbf{Sol:} $\forall x \in \mathbb{R} - \{1, 2\}$}
+
+            \item $\dfrac{1}{x} + \dfrac{1}{x^2} = \dfrac{3}{4}$
+            
+            \textcolor{blue}{m.c.m. $= 4x^2 \Rightarrow 4x + 4 = 3x^2 \Rightarrow 3x^2 - 4x - 4 = 0$ \\
+            \textbf{Sol:} $x_1 = 2, \quad x_2 = -\dfrac{2}{3}$}
+
+            \item $\dfrac{x}{x-1} + \dfrac{2x}{x+1} = 3$
+            
+            \textcolor{blue}{m.c.m. $= x^2 - 1 \Rightarrow x(x+1) + 2x(x-1) = 3(x^2-1)$ \\
+            $3x^2 - x = 3x^2 - 3 \Rightarrow x = 3$ \\
+            \textbf{Sol:} $x = 3$}
+
+            \item $\dfrac{2x+3}{2x-1} - \dfrac{1}{x} = 4$
+            
+            \textcolor{blue}{m.c.m. $= x(2x-1) \Rightarrow x(2x+3) - (2x-1) = 4x(2x-1)$ \\
+            $2x^2 + x + 1 = 8x^2 - 4x \Rightarrow 6x^2 - 5x - 1 = 0$ \\
+            \textbf{Sol:} $x_1 = 1, \quad x_2 = -\dfrac{1}{6}$}
+
+            \item $\dfrac{x+1}{x-2} + \dfrac{2x}{x+2} + 2 = 0$
+            
+            \textcolor{blue}{m.c.m. $= x^2 - 4 \Rightarrow (x+1)(x+2) + 2x(x-2) + 2(x^2-4) = 0$ \\
+            $5x^2 - x - 6 = 0$ \\
+            \textbf{Sol:} $x_1 = -1, \quad x_2 = \dfrac{6}{5}$}
+
+            \item $\dfrac{x+1}{x+5} + \dfrac{1-x}{x-4} = \dfrac{5}{2}$
+            
+            \textcolor{blue}{m.c.m. $= 2(x+5)(x-4) \Rightarrow 2(x+1)(x-4) + 2(1-x)(x+5) = 5(x^2+x-20)$ \\
+            $-14x + 2 = 5x^2 + 5x - 100 \Rightarrow 5x^2 + 19x - 102 = 0$ \\
+            \textbf{Sol:} $x_1 = 3, \quad x_2 = -\dfrac{34}{5}$}
+
+            \item $\dfrac{x+1}{x^2-2x} + \dfrac{x-1}{x} = 2$
+            
+            \textcolor{blue}{m.c.m. $= x(x-2) \Rightarrow (x+1) + (x-1)(x-2) = 2x(x-2)$ \\
+            $x^2 - 2x + 3 = 2x^2 - 4x \Rightarrow x^2 - 2x - 3 = 0$ \\
+            \textbf{Sol:} $x_1 = 3, \quad x_2 = -1$}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones exponenciales:
+        \begin{multicols}{3}
+        \begin{enumerate}
+            \item $3^x-3^{x-1}+3^{x-2}=21$
+            
+            \textcolor{blue}{$3^x\left(1 - \dfrac{1}{3} + \dfrac{1}{9}\right) = 21 \Rightarrow 3^x \cdot \dfrac{7}{9} = 21$ \\
+            $3^x = 27 \Rightarrow \textbf{Sol: } x = 3$}
+
+            \item $7^{x^2 - 4} = 1$
+            
+            \textcolor{blue}{$x^2 - 4 = 0 \Rightarrow \textbf{Sol: } x = \pm 2$}
+
+            \item $2^{3x - 6} = 1$
+            
+            \textcolor{blue}{$3x - 6 = 0 \Rightarrow \textbf{Sol: } x = 2$}
+
+            \item $4^{3x - 1} - 8^{x + 1} = 0$
+            
+            \textcolor{blue}{$2^{6x-2} = 2^{3x+3} \Rightarrow 6x - 2 = 3x + 3$ \\
+            \textbf{Sol:} $x = \dfrac{5}{3}$}
+
+            \item $3^{x^2 - 2} - 27^{x} = 0$
+            
+            \textcolor{blue}{$3^{x^2-2} = 3^{3x} \Rightarrow x^2 - 3x - 2 = 0$ \\
+            \textbf{Sol:} $x = \dfrac{3 \pm \sqrt{17}}{2}$}
+
+            \item $9^x-2 \cdot 3^{x+2}+81=0$
+            
+            \textcolor{blue}{$(3^x)^2 - 18 \cdot 3^x + 81 = 0 \Rightarrow (3^x - 9)^2 = 0$ \\
+            $3^x = 9 \Rightarrow \textbf{Sol: } x = 2$}
+
+            \item $2^{3x - 1} = \dfrac{1}{\sqrt{8}}$
+            
+            \textcolor{blue}{$2^{3x-1} = 2^{-3/2} \Rightarrow 3x - 1 = -\dfrac{3}{2}$ \\
+            \textbf{Sol:} $x = -\dfrac{1}{6}$}
+
+            \item $2^{x+2} + 2^x + 2^{x-1} = 22$
+            
+            \textcolor{blue}{$2^x\left(4 + 1 + \dfrac{1}{2}\right) = 22 \Rightarrow 2^x \cdot \dfrac{11}{2} = 22$ \\
+            $2^x = 4 \Rightarrow \textbf{Sol: } x = 2$}
+
+            \item $9^x - 4 \cdot 3^{x+1} + 27 = 0$
+            
+            \textcolor{blue}{$t^2 - 12t + 27 = 0 \Rightarrow t_1 = 9, \; t_2 = 3$ \\
+            \textbf{Sol:} $x_1 = 2, \; x_2 = 1$}
+
+            \item $5^{2x - 1} = 7$
+            
+            \textcolor{blue}{$(2x-1)\ln 5 = \ln 7$ \\
+            \textbf{Sol:} $x = \dfrac{\log_5 7 + 1}{2}$}
+
+            \item $9^{x-1} - 4 \cdot 3^{x-1} + 3 = 0$
+            
+            \textcolor{blue}{$(3^{x-1})^2 - 4 \cdot 3^{x-1} + 3 = 0 \Rightarrow 3^{x-1} \in \{3, 1\}$ \\
+            \textbf{Sol:} $x_1 = 2, \; x_2 = 1$}
+
+            \item $2^{2x+1} - 9 \cdot 2^x + 4 = 0$
+            
+            \textcolor{blue}{$2t^2 - 9t + 4 = 0 \Rightarrow t_1 = 4, \; t_2 = \dfrac{1}{2}$ \\
+            \textbf{Sol:} $x_1 = 2, \; x_2 = -1$}
+
+            \item $4^{x+1} + 2^{x+3} - 320 = 0$
+            
+            \textcolor{blue}{$4t^2 + 8t - 320 = 0 \Rightarrow t^2 + 2t - 80 = 0$ \\
+            $t_1 = 8, \; t_2 = -10 \text{ (no válida)} \Rightarrow \textbf{Sol: } x = 3$}
+
+            \item $25^x - 6 \cdot 5^{x+1} + 125 = 0$
+            
+            \textcolor{blue}{$t^2 - 30t + 125 = 0 \Rightarrow t_1 = 25, \; t_2 = 5$ \\
+            \textbf{Sol:} $x_1 = 2, \; x_2 = 1$}
+
+            \item $3^{2x-1} - 4 \cdot 3^{x-1} + 1 = 0$
+            
+            \textcolor{blue}{$3^{2x} - 4 \cdot 3^x + 3 = 0 \Rightarrow 3^x \in \{3, 1\}$ \\
+            \textbf{Sol:} $x_1 = 1, \; x_2 = 0$}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las siguientes ecuaciones logarítmicas: 
+        \begin{multicols}{3}
+        \begin{enumerate}
+            \item $\log_2 (3x - 1) = 3$
+            
+            \textcolor{blue}{$3x - 1 = 2^3 = 8 \Rightarrow \textbf{Sol: } x = 3$}
+
+            \item $\log (x^2 - 15) = 2$
+            
+            \textcolor{blue}{$x^2 - 15 = 100 \Rightarrow x^2 = 115$ \\
+            \textbf{Sol:} $x = \pm \sqrt{115}$}
+
+            \item $\log_3 (2x + 5) = \log_3 (x + 9)$
+            
+            \textcolor{blue}{$2x + 5 = x + 9 \Rightarrow \textbf{Sol: } x = 4$}
+
+            \item $\log x + \log 5 = 2$
+            
+            \textcolor{blue}{$\log(5x) = 2 \Rightarrow 5x = 100 \Rightarrow \textbf{Sol: } x = 20$}
+
+            \item $\log_2 (x + 2) + \log_2 (x - 2) = 5$
+            
+            \textcolor{blue}{$x^2 - 4 = 32 \Rightarrow x = \pm 6$ ($-6 \notin \text{Dom}$) \\
+            \textbf{Sol:} $x = 6$}
+
+            \item $2\log x - \log (x + 6) = 0$
+            
+            \textcolor{blue}{$\dfrac{x^2}{x+6} = 1 \Rightarrow x^2 - x - 6 = 0$ ($-2 \notin \text{Dom}$) \\
+            \textbf{Sol:} $x = 3$}
+
+            \item $\log (x + 1) - \log (x - 2) = 1$
+            
+            \textcolor{blue}{$\dfrac{x+1}{x-2} = 10 \Rightarrow x + 1 = 10x - 20$ \\
+            \textbf{Sol:} $x = \dfrac{7}{3}$}
+
+            \item $(\log x)^2 - 5\log x + 6 = 0$
+            
+            \textcolor{blue}{$\log x \in \{3, 2\} \Rightarrow \textbf{Sol: } x_1 = 1000, \; x_2 = 100$}
+
+            \item $\log_4 9 + \log_2 (x + 1) = 2\log_2 x$
+            
+            \textcolor{blue}{$\log_2 3 + \log_2(x+1) = \log_2 x^2 \Rightarrow 3x + 3 = x^2$ \\
+            \textbf{Sol:} $x = \dfrac{3 + \sqrt{21}}{2}$}
+
+            \item $\log_3 x - \log_9 (x + 2) = 0$
+            
+            \textcolor{blue}{$\log_9 x^2 = \log_9(x+2) \Rightarrow x^2 - x - 2 = 0$ \\
+            \textbf{Sol:} $x = 2$}
+
+            \item $\log_{25} 16 + \log_5 (x - 1) = \log_5 (2x + 2)$
+            
+            \textcolor{blue}{$\log_5 4 + \log_5(x-1) = \log_5(2x+2) \Rightarrow 4x - 4 = 2x + 2$ \\
+            \textbf{Sol:} $x = 3$}
+
+            \item $\log_2 x = 4\log_x 2$
+            
+            \textcolor{blue}{$(\log_2 x)^2 = 4 \Rightarrow \log_2 x = \pm 2$ \\
+            \textbf{Sol:} $x_1 = 4, \; x_2 = \dfrac{1}{4}$}
+
+            \item $\log_3 x = 2\log_x 3 + 1$
+            
+            \textcolor{blue}{$t^2 - t - 2 = 0 \Rightarrow \log_3 x \in \{2, -1\}$ \\
+            \textbf{Sol:} $x_1 = 9, \; x_2 = \dfrac{1}{3}$}
+
+            \item $\log_5 x + 1 = 6\log_x 5$
+            
+            \textcolor{blue}{$t^2 + t - 6 = 0 \Rightarrow \log_5 x \in \{2, -3\}$ \\
+            \textbf{Sol:} $x_1 = 25, \; x_2 = \dfrac{1}{125}$}
+
+            \item $\dfrac{\ln(16-x^2)}{\ln(3x-4)}=2$
+            
+            \textcolor{blue}{$16 - x^2 = (3x-4)^2 \Rightarrow 10x^2 - 24x = 0$ ($0 \notin \text{Dom}$) \\
+            \textbf{Sol:} $x = \dfrac{12}{5}$}
+        \end{enumerate}
+        \end{multicols}
+
+    \item Resuelve las ecuaciones del tipo $(...) \cdot (...) = 0$:
+        \begin{multicols}{3}
+        \begin{enumerate}
+            \item $x(x+1)(x-2)\left(x - \dfrac{1}{2}\right) = 0$
+            
+            \textcolor{blue}{Igualando cada factor a cero: \\
+            \textbf{Sol:} $x_1 = 0, \; x_2 = -1, \; x_3 = 2, \; x_4 = \dfrac{1}{2}$}
+
+            \item $x^3 - 5x^2 + 4x = 0$
+            
+            \textcolor{blue}{$x(x^2 - 5x + 4) = x(x-1)(x-4) = 0$ \\
+            \textbf{Sol:} $x_1 = 0, \; x_2 = 1, \; x_3 = 4$}
+
+            \item $x^3 + 2x^2 - x - 2 = 0$
+            
+            \textcolor{blue}{$x^2(x+2) - (x+2) = (x+2)(x^2-1) = 0$ \\
+            \textbf{Sol:} $x_1 = -2, \; x_2 = 1, \; x_3 = -1$}
+        \end{enumerate}
+        \end{multicols}
+\end{enumerate}
+
+\end{document}
