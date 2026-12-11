@@ -1,9 +1,9 @@
 # Fdb version 4
-["pdflatex"] 1796895774.67609 "c:/Users/Usuario/Documents/workspaces/MaterialClase/3ºESO/Recuperación1ºEvaluación.tex" "build/Recuperación1ºEvaluación.pdf" "Recuperación1ºEvaluación" 1796895776.49242 0
-  "Recuperación1ºEvaluación.tex" 1796895773 2827 beea5f13b67f0853860cac4a7d9c1af6 ""
+["pdflatex"] 1796975145.3431 "c:/Users/Usuario/Documents/workspaces/MaterialClase/3ºESO/Recuperación1ºEvaluación.tex" "build/Recuperación1ºEvaluación.pdf" "Recuperación1ºEvaluación" 1796975147.20317 0
+  "Recuperación1ºEvaluación.tex" 1796975144 4532 32c4670cf1e8ce9a4f33bea01997f614 ""
   "build/../../img-Logos/IesSierraCarrascoy.png" 1793085928 66536 34ad6a6fed7b6208f6e0957bf383f1af ""
-  "build/Recuperación1ºEvaluación.aux" 1796895776 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
-  "c:/Users/Usuario/Documents/workspaces/MaterialClase/3ºESO/Recuperación1ºEvaluación.tex" 1796895773 2827 beea5f13b67f0853860cac4a7d9c1af6 ""
+  "build/Recuperación1ºEvaluación.aux" 1796975147 32 ab05033ccbb38b00a31b200ccedf8001 "pdflatex"
+  "c:/Users/Usuario/Documents/workspaces/MaterialClase/3ºESO/Recuperación1ºEvaluación.tex" 1796975144 4532 32c4670cf1e8ce9a4f33bea01997f614 ""
   "c:/texlive/2024/texmf-dist/fonts/enc/dvips/base/8r.enc" 1725537521 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "c:/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1725538021 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2024/texmf-dist/fonts/tfm/adobe/helvetic/phvb7t.tfm" 1725538356 2240 eb56c13537f4d8a0bd3fafc25572b1bd ""
@@ -27,6 +27,7 @@
   "c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1725536982 1124 6c73e740cf17375f03eec0ee63599741 ""
   "c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1725536982 1116 933a60c408fc0a863a92debe84b2d294 ""
   "c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1725536982 1120 8b7d695260f3cff42e636090a8002094 ""
+  "c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb" 1725536226 30251 6afa5cb1d0204815a708a080681d4674 ""
   "c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb" 1725536226 36741 0ee9e374ec3e30da87cdfb0ea3575226 ""
   "c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1725536226 32722 d7379af29a190c3f453aba36302ff5a9 ""
   "c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1725536226 32734 69e00a6b65cedb993666e42eedb3d48f ""
